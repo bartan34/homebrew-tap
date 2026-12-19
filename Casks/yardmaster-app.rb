@@ -4,8 +4,8 @@
 # `Casks/yardmaster-app.rb` when the release is published (docs/release.md).
 #   brew install --cask bartan34/tap/yardmaster-app
 cask "yardmaster-app" do
-  version "0.1.0"
-  sha256 "078e32fc7e03fdf355ad237cacecf94c0a790666e1c49eef884987a576dfa395"
+  version "0.2.0"
+  sha256 "3e61bf91f967dac96db569e9668ef1ab07fb8fb38812884af9083abdedddab52"
 
   url "https://github.com/bartan34/yardmaster/releases/download/v#{version}/Yardmaster-macOS-universal.dmg",
       verified: "github.com/bartan34/yardmaster/"
@@ -18,6 +18,9 @@ cask "yardmaster-app" do
     strategy :github_latest
   end
 
+  # The app updates itself (Settings → Updates), so `brew upgrade` leaves it alone
+  # unless asked with --greedy.
+  auto_updates true
   depends_on macos: ">= :monterey"
 
   app "Yardmaster.app"
