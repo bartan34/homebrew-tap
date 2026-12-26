@@ -6,28 +6,28 @@
 class Yardmaster < Formula
   desc "Mission control for the AI coding agents on your machine (CLI and MCP server)"
   homepage "https://getyardmaster.app"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.0/yardmaster-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d80d5663d38600399cf023438754a48472ecffa0c4cc783f57324ab48be695e8"
+      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.1/yardmaster-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "270635d59cdf6b6ddf1dc4a24c3e687a56eb467e0aaf1ac9ec17a450dd1e9a1c"
     end
     on_intel do
-      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.0/yardmaster-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b744b0e3e2ff9884be7ecdc75ca5a4b7124d204fc24cba45bbb04d2fe25b43ee"
+      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.1/yardmaster-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "32df02db41127f6475728a4beb077a40b0be4cffd601574d4062ab561a73d7da"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.0/yardmaster-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "32a0dd4bc60e54e36b10ea298d9ba2090cfff4aff2da1a930eb71d70421b878b"
+      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.1/yardmaster-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b0529ed773d9df413950b2a299eac142a6ac57ffbd6a5f6e2717cbddb9761061"
     end
     on_intel do
-      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.0/yardmaster-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2a62a09f3b0626e362b554ddeef8058f3cc55bdb31c8b97f10ab436b081152ee"
+      url "https://github.com/bartan34/yardmaster/releases/download/v0.2.1/yardmaster-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "46ec08fbeafcdba49d6423613205f534b7b3dbd1e7e71eec986541943679eb90"
     end
   end
 
